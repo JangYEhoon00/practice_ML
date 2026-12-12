@@ -1,0 +1,34 @@
+{
+  "name": "grass",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "flying",
+      "poison",
+      "bug",
+      "steel",
+      "fire",
+      "grass",
+      "dragon"
+    ],
+    "double_damage_to": [
+      "ground",
+      "rock",
+      "water"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "ground",
+      "water",
+      "grass",
+      "electric"
+    ],
+    "double_damage_from": [
+      "flying",
+      "poison",
+      "bug",
+      "fire",
+      "ice"
+    ]
+  }
+}

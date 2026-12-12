@@ -1,0 +1,27 @@
+{
+  "name": "dark",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "fighting",
+      "dark",
+      "fairy"
+    ],
+    "double_damage_to": [
+      "ghost",
+      "psychic"
+    ],
+    "no_damage_from": [
+      "psychic"
+    ],
+    "half_damage_from": [
+      "ghost",
+      "dark"
+    ],
+    "double_damage_from": [
+      "fighting",
+      "bug",
+      "fairy"
+    ]
+  }
+}

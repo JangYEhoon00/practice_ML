@@ -1,0 +1,33 @@
+{
+  "name": "fighting",
+  "damage_relations": {
+    "no_damage_to": [
+      "ghost"
+    ],
+    "half_damage_to": [
+      "flying",
+      "poison",
+      "bug",
+      "psychic",
+      "fairy"
+    ],
+    "double_damage_to": [
+      "normal",
+      "rock",
+      "steel",
+      "ice",
+      "dark"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "rock",
+      "bug",
+      "dark"
+    ],
+    "double_damage_from": [
+      "flying",
+      "psychic",
+      "fairy"
+    ]
+  }
+}

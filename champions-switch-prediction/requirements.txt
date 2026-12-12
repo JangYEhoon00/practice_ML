@@ -1,0 +1,7 @@
+# Python 3.12 (conda env ML). 보고서 수치를 똑같이 재현하려고 버전을 고정함.
+pandas==3.1.1
+numpy==2.5.5
+scikit-learn==1.9.1
+pyarrow==26.0.1
+matplotlib==3.10.9
+ipykernel==7.4.0

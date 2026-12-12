@@ -1,0 +1,27 @@
+{
+  "name": "water",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "water",
+      "grass",
+      "dragon"
+    ],
+    "double_damage_to": [
+      "ground",
+      "rock",
+      "fire"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "steel",
+      "fire",
+      "water",
+      "ice"
+    ],
+    "double_damage_from": [
+      "grass",
+      "electric"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "poison",
+  "damage_relations": {
+    "no_damage_to": [
+      "steel"
+    ],
+    "half_damage_to": [
+      "poison",
+      "ground",
+      "rock",
+      "ghost"
+    ],
+    "double_damage_to": [
+      "grass",
+      "fairy"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "fighting",
+      "poison",
+      "bug",
+      "grass",
+      "fairy"
+    ],
+    "double_damage_from": [
+      "ground",
+      "psychic"
+    ]
+  }
+}

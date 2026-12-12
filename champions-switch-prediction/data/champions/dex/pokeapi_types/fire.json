@@ -1,0 +1,32 @@
+{
+  "name": "fire",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "rock",
+      "fire",
+      "water",
+      "dragon"
+    ],
+    "double_damage_to": [
+      "bug",
+      "steel",
+      "grass",
+      "ice"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "bug",
+      "steel",
+      "fire",
+      "grass",
+      "ice",
+      "fairy"
+    ],
+    "double_damage_from": [
+      "ground",
+      "rock",
+      "water"
+    ]
+  }
+}

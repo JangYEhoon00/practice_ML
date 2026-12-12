@@ -1,0 +1,27 @@
+{
+  "name": "ghost",
+  "damage_relations": {
+    "no_damage_to": [
+      "normal"
+    ],
+    "half_damage_to": [
+      "dark"
+    ],
+    "double_damage_to": [
+      "ghost",
+      "psychic"
+    ],
+    "no_damage_from": [
+      "normal",
+      "fighting"
+    ],
+    "half_damage_from": [
+      "poison",
+      "bug"
+    ],
+    "double_damage_from": [
+      "ghost",
+      "dark"
+    ]
+  }
+}

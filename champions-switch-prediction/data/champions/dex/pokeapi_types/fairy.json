@@ -1,0 +1,28 @@
+{
+  "name": "fairy",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "poison",
+      "steel",
+      "fire"
+    ],
+    "double_damage_to": [
+      "fighting",
+      "dragon",
+      "dark"
+    ],
+    "no_damage_from": [
+      "dragon"
+    ],
+    "half_damage_from": [
+      "fighting",
+      "bug",
+      "dark"
+    ],
+    "double_damage_from": [
+      "poison",
+      "steel"
+    ]
+  }
+}

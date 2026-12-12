@@ -1,0 +1,9 @@
+# 환경 / IDE / OS
+.venv/
+.idea/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# 원본 리플레이 데이터 (32MB, 받는 법은 README)
+data/champions_singles/*.parquet

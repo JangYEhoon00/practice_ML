@@ -1,0 +1,37 @@
+{
+  "name": "steel",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "steel",
+      "fire",
+      "water",
+      "electric"
+    ],
+    "double_damage_to": [
+      "rock",
+      "ice",
+      "fairy"
+    ],
+    "no_damage_from": [
+      "poison"
+    ],
+    "half_damage_from": [
+      "normal",
+      "flying",
+      "rock",
+      "bug",
+      "steel",
+      "grass",
+      "psychic",
+      "ice",
+      "dragon",
+      "fairy"
+    ],
+    "double_damage_from": [
+      "fighting",
+      "ground",
+      "fire"
+    ]
+  }
+}

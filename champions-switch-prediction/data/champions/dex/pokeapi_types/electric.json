@@ -1,0 +1,26 @@
+{
+  "name": "electric",
+  "damage_relations": {
+    "no_damage_to": [
+      "ground"
+    ],
+    "half_damage_to": [
+      "grass",
+      "electric",
+      "dragon"
+    ],
+    "double_damage_to": [
+      "flying",
+      "water"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "flying",
+      "steel",
+      "electric"
+    ],
+    "double_damage_from": [
+      "ground"
+    ]
+  }
+}

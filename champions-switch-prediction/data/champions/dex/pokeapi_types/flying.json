@@ -1,0 +1,29 @@
+{
+  "name": "flying",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "rock",
+      "steel",
+      "electric"
+    ],
+    "double_damage_to": [
+      "fighting",
+      "bug",
+      "grass"
+    ],
+    "no_damage_from": [
+      "ground"
+    ],
+    "half_damage_from": [
+      "fighting",
+      "bug",
+      "grass"
+    ],
+    "double_damage_from": [
+      "rock",
+      "electric",
+      "ice"
+    ]
+  }
+}

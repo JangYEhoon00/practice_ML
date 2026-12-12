@@ -1,0 +1,26 @@
+{
+  "name": "dragon",
+  "damage_relations": {
+    "no_damage_to": [
+      "fairy"
+    ],
+    "half_damage_to": [
+      "steel"
+    ],
+    "double_damage_to": [
+      "dragon"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "fire",
+      "water",
+      "grass",
+      "electric"
+    ],
+    "double_damage_from": [
+      "ice",
+      "dragon",
+      "fairy"
+    ]
+  }
+}

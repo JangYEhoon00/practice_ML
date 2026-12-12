@@ -1,0 +1,31 @@
+{
+  "name": "bug",
+  "damage_relations": {
+    "no_damage_to": [],
+    "half_damage_to": [
+      "fighting",
+      "flying",
+      "poison",
+      "ghost",
+      "steel",
+      "fire",
+      "fairy"
+    ],
+    "double_damage_to": [
+      "grass",
+      "psychic",
+      "dark"
+    ],
+    "no_damage_from": [],
+    "half_damage_from": [
+      "fighting",
+      "ground",
+      "grass"
+    ],
+    "double_damage_from": [
+      "flying",
+      "rock",
+      "fire"
+    ]
+  }
+}

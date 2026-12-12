@@ -11,7 +11,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from champions_switch import BASE, MOVES, PIVOT, SEED, hp_pct, load_rows
+from codes.champions_switch import BASE, MOVES, PIVOT, SEED, hp_pct, load_rows
 
 STATE = ["disadvantage", "advantage", "atk", "def", "spa", "spd", "spe", "bench", "hp", "turns_in"]
 EXTRA = ["bench_seen_op", "bench_safe_op", "bench_hits_op", "bench_safe_me", "bench_hits_me"]  # 점검용

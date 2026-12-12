@@ -19,8 +19,8 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-from champions_switch import BASE, FEATURES, SEED, TURNS, load_rows
-from compare_features import compare
+from codes.champions_switch import BASE, FEATURES, SEED, TURNS, load_rows
+from codes.compare_features import compare
 
 OUT = BASE / "report"
 COST = 3  # 대표 기준: 교체를 놓치는 손해 = 헛된 대비의 3배

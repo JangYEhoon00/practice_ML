@@ -11,7 +11,7 @@ from sklearn.metrics import roc_auc_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from champions_switch import FEATURES, FIELD, SEED, load_rows
+from codes.champions_switch import FEATURES, FIELD, SEED, load_rows
 
 MODELS = {
     "로지스틱": lambda: make_pipeline(StandardScaler(), LogisticRegression()),

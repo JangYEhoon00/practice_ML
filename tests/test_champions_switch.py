@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from champions_switch import COLUMNS, FEATURES, STATS, parse
+from codes.champions_switch import COLUMNS, FEATURES, STATS, parse
 
 
 START = (
